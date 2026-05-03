@@ -15,3 +15,10 @@ def test_has_title(page: Page):
     # Expect a title "to contain" a substring.
     #¤ Men när sidan väl är laddad, finns det för det mesta ingen anledning att vänta länge
     expect(page).to_have_title(re.compile("Agile helper"), timeout=200)
+
+
+# page-objektet motsvarar en flik i webläsaren
+# olika testfall öppnar olika flikar i webläsaren
+# page-objektet som öppnas på rad 12 är det som kollas i expect att den ska ha titeln
+# "Agile helper"
+
